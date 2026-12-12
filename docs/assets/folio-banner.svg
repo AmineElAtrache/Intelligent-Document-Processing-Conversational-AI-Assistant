@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+  <title id="title">Folio: answers you can trace</title>
+  <desc id="desc">A document becomes structured evidence, then a cited answer. Four stages: ingest, structure, retrieve, answer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101f32"/><stop offset="1" stop-color="#07131d"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#183644"/><stop offset="1" stop-color="#102332"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b9d8e7" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="1280" height="440" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="440" rx="24" fill="url(#grid)"/>
+  <path d="M780 0H1256Q1280 0 1280 24V315H845Z" fill="#16323f" opacity=".38"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g transform="translate(56 42)">
+      <rect width="38" height="38" rx="10" fill="#71e4c0"/>
+      <path d="M12 11H27M12 19H24M12 11V28" fill="none" stroke="#09261f" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="52" y="27" fill="#eaf5f8" font-size="27" font-weight="700" letter-spacing="4">FOLIO</text>
+      <text x="0" y="105" fill="#f3f7fb" font-size="48" font-weight="700" letter-spacing="-1">Your documents.</text>
+      <text x="0" y="163" fill="#71e4c0" font-size="48" font-weight="700" letter-spacing="-1">Answers you can trace.</text>
+      <text x="1" y="205" fill="#b2c5d5" font-size="19">Intelligent document processing + conversational retrieval</text>
+      <text x="1" y="239" fill="#8199af" font-size="15" letter-spacing="1.1">OCR  /  FIELD EXTRACTION  /  FAISS  /  OPTIONAL LLMs</text>
+    </g>
+    <g transform="translate(866 43)">
+      <rect x="66" y="9" width="196" height="222" rx="15" fill="#122537" stroke="#2b4458" transform="rotate(8 164 120)"/>
+      <rect x="28" y="22" width="196" height="222" rx="15" fill="#1d3c49" stroke="#42616b" transform="rotate(-7 126 133)"/>
+      <rect x="43" y="17" width="196" height="222" rx="15" fill="#eaf1f3"/>
+      <rect x="64" y="40" width="39" height="6" rx="3" fill="#25876f"/>
+      <rect x="64" y="66" width="129" height="9" rx="4" fill="#476675"/>
+      <path d="M64 94H212M64 110H196M64 126H209M64 173H212M64 189H183" stroke="#bdcdd3" stroke-width="5" stroke-linecap="round"/>
+      <rect x="58" y="138" width="165" height="20" rx="4" fill="#b1e9d7"/>
+      <path d="M65 148H190" stroke="#27846d" stroke-width="5" stroke-linecap="round"/>
+      <path d="M221 148H270V195" fill="none" stroke="#71e4c0" stroke-width="2" stroke-dasharray="4 5"/>
+      <circle cx="221" cy="148" r="4" fill="#25876f"/>
+      <rect x="116" y="195" width="212" height="67" rx="12" fill="url(#card)" stroke="#4b9b87"/>
+      <circle cx="140" cy="219" r="9" fill="#71e4c0"/>
+      <path d="M136 219L139 222L144 216" fill="none" stroke="#103c30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="157" y="224" fill="#e2f7ed" font-size="14" font-weight="600">Source attached</text>
+      <text x="132" y="246" fill="#a7c2c9" font-size="12">Document  /  Page  /  Chunk</text>
+    </g>
+    <g transform="translate(56 333)">
+      <path d="M256 28H322M554 28H620M852 28H918" fill="none" stroke="#375664" stroke-width="2"/>
+      <path d="M313 23L320 28L313 33M611 23L618 28L611 33M909 23L916 28L909 33" fill="none" stroke="#71e4c0" stroke-width="2" stroke-linecap="round"/>
+      <g>
+        <rect width="266" height="60" rx="11" fill="#112736" stroke="#2a4555"/>
+        <text x="18" y="24" fill="#71e4c0" font-size="12" font-weight="700">01</text>
+        <text x="50" y="25" fill="#e2edf3" font-size="16" font-weight="600">INGEST</text>
+        <text x="50" y="45" fill="#8fa9bb" font-size="12">PDFs, scans, images, office files</text>
+      </g>
+      <g transform="translate(298)">
+        <rect width="266" height="60" rx="11" fill="#112736" stroke="#2a4555"/>
+        <text x="18" y="24" fill="#71e4c0" font-size="12" font-weight="700">02</text>
+        <text x="50" y="25" fill="#e2edf3" font-size="16" font-weight="600">STRUCTURE</text>
+        <text x="50" y="45" fill="#8fa9bb" font-size="12">Text, fields, page-aware chunks</text>
+      </g>
+      <g transform="translate(596)">
+        <rect width="266" height="60" rx="11" fill="#112736" stroke="#2a4555"/>
+        <text x="18" y="24" fill="#71e4c0" font-size="12" font-weight="700">03</text>
+        <text x="50" y="25" fill="#e2edf3" font-size="16" font-weight="600">RETRIEVE</text>
+        <text x="50" y="45" fill="#8fa9bb" font-size="12">FAISS over local hash vectors</text>
+      </g>
+      <g transform="translate(894)">
+        <rect width="266" height="60" rx="11" fill="#12352f" stroke="#3d8f79"/>
+        <text x="18" y="24" fill="#71e4c0" font-size="12" font-weight="700">04</text>
+        <text x="50" y="25" fill="#e2edf3" font-size="16" font-weight="600">ANSWER</text>
+        <text x="50" y="45" fill="#add0c6" font-size="12">Inspect the retrieved sources</text>
+      </g>
+    </g>
+  </g>
+</svg>
